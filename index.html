@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Техническая поддержка ООО «Делитек» | Delitec Support Portal</title>
+    <meta name="description" content="Поиск заявок технической поддержки ООО «Делитек» по номеру, теме и модулю. Схемы и инструкции для Delitec TMS, 1С и веб-портала.">
+    <link rel="stylesheet" href="style.min.css">
+    <script src="script.min.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <div class="wrap bar">
+            <div class="brand"><strong>Delitec</strong> Support Portal</div>
+            <nav><a href="#tickets">Заявки</a><a href="#solutions">Решения</a></nav>
+            <span>ООО «Делитек»</span>
+        </div>
+    </header>
+    <main class="wrap">
+        <h1>Техническая поддержка</h1>
+        <form role="search">
+            <input id="query" aria-label="Поиск по заявкам" placeholder="Поиск по номеру, теме или модулю" autocomplete="off">
+            <button>Найти</button>
+        </form>
+        <section id="tickets">
+            <div class="heading">
+                <h2>Последние заявки</h2>
+                <span id="count" role="status"></span>
+            </div>
+            <table aria-label="Заявки поддержки">
+                <thead><tr><th>Номер</th><th>Тема заявки</th><th>Модуль</th><th>Статус</th><th>Дата создания</th></tr></thead>
+                <tbody></tbody>
+            </table>
+        </section>
+        <section id="solutions">
+            <h2>Решения по модулям</h2>
+            <div class="cards">
+                <article class="card">
+                    <img src="tms.png" width="2160" height="900" loading="lazy" alt="Схема размещения грузовых мест Delitec TMS">
+                    <h3>Delitec TMS</h3>
+                    <p>Планирование рейсов и контроль перевозок</p>
+                    <details><summary>Как обновить маршрут?</summary>Откройте карточку рейса, проверьте адреса и порядок точек доставки. Выполните пересчёт маршрута и сохраните рейс.</details>
+                </article>
+                <article class="card">
+                    <img src="1c.png" width="2160" height="900" loading="lazy" alt="Схема обмена между базами 1С">
+                    <h3>1С</h3>
+                    <p>Обмен данными и учёт документов</p>
+                    <details><summary>Как проверить обмен?</summary>Откройте журнал синхронизации, найдите последний сеанс и проверьте список ошибок. Устраните ошибки заполнения документов и повторите обмен.</details>
+                </article>
+                <article class="card">
+                    <img src="web.png" width="2160" height="900" loading="lazy" alt="Схема страниц личного кабинета веб-портала">
+                    <h3>Веб-портал</h3>
+                    <p>Личный кабинет и управление доступом</p>
+                    <details><summary>Как восстановить доступ?</summary>На странице входа выберите «Забыли пароль?». Укажите рабочую почту и перейдите по ссылке из письма. Если письмо не пришло, проверьте папку «Спам».</details>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="footer"><div class="wrap">ООО «Делитек»</div></footer>
+</body>
+</html>
